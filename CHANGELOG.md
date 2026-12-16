@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.7](https://github.com/aicore8/ai-mysql/compare/v0.1.6...v0.1.7) (2026-12-16)
+
+
+### Bug Fixes
+
+* **compat:** no misleading SCRIPT ERROR when a caller's callback reference fails, as in oxmysql ([4f4b413](https://github.com/aicore8/ai-mysql/commit/4f4b413c2d8f17f8c5e2cd53150c6253e1302179))
+
 ## [0.1.6](https://github.com/aicore8/ai-mysql/compare/v0.1.5...v0.1.6) (2026-11-18)
 
 
